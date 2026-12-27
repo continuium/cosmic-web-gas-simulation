@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmic web</title>
+<link rel="stylesheet" href="css/style.css">
+
+<canvas id="c"></canvas>
+<div id="box" hidden></div>
+<div id="note" hidden></div>
+<nav><button id="bang">New Big Bang</button><button id="pause">Pause</button>
+<label>Speed <input id="speed" autocomplete="off" type="range" min="1" max="32" value="1"> <b id="spd">1x</b></label>
+<button id="dm">Dark matter: on</button><button id="view">View: gas</button>
+<label>Size <select id="res"><option value="huge">Huge</option><option value="big">Big</option><option value="small">Small</option></select></label>
+<button id="home">Reset view</button><button id="lasso">Lasso: off</button><button id="back" hidden>Back to universe</button><button id="q">Sphere: smooth</button><span id="info">Loading</span></nav>
+<script src="src/config.js"></script>
+<script src="src/gl.js"></script>
+<script src="src/web/shaders.js"></script>
+<script src="src/web/simulation.js"></script>
+<script src="src/web/render.js"></script>
+<script src="src/lasso/sphere.js"></script>
+<script src="src/lasso/lasso.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/main.js"></script>
+</html>
