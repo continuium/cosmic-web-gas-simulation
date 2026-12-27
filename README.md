@@ -37,3 +37,8 @@ so the page works straight from disk.
 - The 2D web is a flat model, not a full 3D universe.
 - The sphere's depth and fine detail are invented from the circled picture.
 - Cooling rates and displayed scales are approximate.
+
+## Legacy C version
+`legacy/universe.c` is an earlier CPU version that simulates gas only, written to be compiled
+to WebAssembly. **The page does not use it**, and it has no lasso or particle dark matter.
+It exports `reset`, `step`, `draw` and `scale`; the page that loaded it is not included.
